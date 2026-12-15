@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<PackageId>Lab.Platform.Hosting</PackageId>
+<Description>Démarrage des API : environnement, exceptions, santé, repositories.</Description>
+</PropertyGroup>
+<ItemGroup>
+<FrameworkReference Include="Microsoft.AspNetCore.App" />
+</ItemGroup>
+</Project>

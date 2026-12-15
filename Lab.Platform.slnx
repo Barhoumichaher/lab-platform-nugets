@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lab.Platform.Caching/Lab.Platform.Caching.csproj" />
+    <Project Path="src/Lab.Platform.Hosting/Lab.Platform.Hosting.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lab.Platform.Tests/Lab.Platform.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,13 @@
+<Project>
+<PropertyGroup>
+<TargetFramework>net10.0</TargetFramework>
+<Nullable>enable</Nullable>
+<ImplicitUsings>enable</ImplicitUsings>
+<!-- Version par défaut. En CI, elle est remplacée par celle du tag Git (v1.2.0 -> 1.2.0). -->
+<Version>1.0.0</Version>
+<Authors>ton-compte</Authors>
+<RepositoryUrl>https://github.com/ton-compte/lab-platform-nugets</RepositoryUrl>
+<GenerateDocumentationFile>true</GenerateDocumentationFile>
+<NoWarn>$(NoWarn);CS1591</NoWarn>
+</PropertyGroup>
+</Project>

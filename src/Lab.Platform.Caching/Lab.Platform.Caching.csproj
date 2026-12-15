@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<PackageId>Lab.Platform.Caching</PackageId>
+<Description>Cache distribué : lire une valeur ou la calculer et la stocker.</Description>
+</PropertyGroup>
+<ItemGroup>
+<FrameworkReference Include="Microsoft.AspNetCore.App" />
+</ItemGroup>
+</Project>
